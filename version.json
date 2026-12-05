@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "platforms": {
+    "android": {
+      "latestVersion": "2.1.5",
+      "latestBuild": 0,
+      "updateUrl": "https://play.google.com/store/apps/details?id=com.thiagoambrosi.notafacil"
+    },
+    "ios": {
+      "latestVersion": "2.2.0",
+      "latestBuild": 0,
+      "updateUrl": "https://apps.apple.com/br/app/nfs-e-simples/id6790145983"
+    },
+    "macos": {
+      "latestVersion": "2.2.0",
+      "latestBuild": 0,
+      "updateUrl": "https://nfse.thiagoambrosi.com.br/#baixar"
+    },
+    "windows": {
+      "latestVersion": "2.1.5",
+      "latestBuild": 0,
+      "updateUrl": "https://nfse.thiagoambrosi.com.br/#baixar"
+    }
+  }
+}

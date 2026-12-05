@@ -1,0 +1,5 @@
+# Instaladores ficam no GitHub Releases
+assets/*.dmg
+assets/*.zip
+Archive.zip
+.DS_Store
